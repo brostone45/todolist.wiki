@@ -1,4 +1,4 @@
-Welcome to the todolist wiki!
+**Welcome to the todolist wiki!**
 
 This wiki is mainly directed to the analysis and illustration of the development of the application both for the Back-End and Front-End.
 
