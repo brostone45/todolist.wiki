@@ -85,3 +85,56 @@ Este directorio contiene la lógica de negocio de la aplicación. Aquí se aloja
 `index.js`
 
 Este es el punto de entrada principal de la aplicación, el archivo donde se inicializa todo el código del frontend. Aquí se inicializa el `router` para que se muestre el contenido requerido.
+
+## Buenas prácticas y convenciones
+
+### Naming
+1. **Nombres de Variables**
+   * **Nombres descriptivos y específicos:** Las variables deben reflejar claramente su propósito o el tipo de datos que almacenan. Evita nombres genéricos como data, temp, info, etc.
+      * ✅ `userFirstName`
+      * ❌ `name`
+   * **Camel Case para variables:** Utiliza camelCase para las variables.
+      * ✅ `userAge`, `taskList`
+      * ❌ `Userage`, `task_list`
+2. **Nombres de Funciones**
+   * **Verbos de acción:** Usa verbos que describan claramente la acción que realiza la función. Las funciones deben responder a la pregunta: "¿Qué hace esta función?".
+      * ✅ `fetchUserData()`, `calculateTotalPrice()`
+      * ❌ `userData()`, `priceTotal()`
+   * **Longitud adecuada:** Los nombres de funciones deben ser lo suficientemente descriptivos para entender su propósito sin ser demasiado largos.
+      * ✅ `updateUserProfile()`
+      * ❌ `updateUserProfileDataIfItExistsAndIsValid()`
+3. **Nombres de Clases y Componentes**
+   * **Pascal Case para clases y componentes:** Usa PascalCase (la primera letra de cada palabra en mayúscula) para nombres de clases y componentes.
+      * ✅ `UserProfile`, `TaskManager`
+      * ❌ `userprofile`, `taskmanager`
+   * **Nombres sustantivos:** Los nombres de clases y componentes deben ser sustantivos que reflejen claramente el rol del componente.
+      * ✅ `Button`, `TaskList`
+      * ❌ `getUser`, `updateTask`
+4. **Nombres de Parámetros y Argumentos**
+   * **Objetos literales:** Usa objetos literales (`{}`) para encapsular los parámetros y argumentos, principalmente, de componentes, pero para funciones con muchos parámetros, es necesario usar objetos literales.
+      * ✅ `Input({ labelText, placeholder, type })`
+      * ❌ `Input( labelText, placeholder, type )`
+   * **Contextual:** Los parámetros deben tener nombres que indiquen claramente su propósito en la función.
+      * ✅ `updateTask(taskId, changes)`
+      * ❌ `updateTask(a, b)`
+   * **Evita abreviaturas:** Usa nombres completos en lugar de abreviaturas a menos que sean muy comunes.
+      * ✅ `filePath`, `isAuthenticated`
+      * ❌ `fp`, `auth`
+5. **Nombres de Archivos**
+   * **Páginas:** Usa PascalCase para nombres de archivos que correspondan a páginas.
+      * ✅ `UserProfile.js`, `SignUp.js`
+      * ❌ `userprofile.js`, `signup.js`
+   * **Componentes y utilidades:** Usa kebab-case para archivos de utilidades o componente.
+      * ✅ `date-helpers.js`, `tasks-list.js`
+      * ❌ `dateHelpers.js`, `TasksList.js`
+   * **Consistencia en sufijos:** Usa sufijos coherentes para tipos específicos de archivos:
+      * Componentes: tasks-list.component.js
+      * Servicios: auth.service.js
+      * Pruebas: task-manager.test.js
+7. **Nombres en Archivos de Estilo (CSS)**
+   * **Nombre de clases:** Utiliza kebab-case para nombrar clases, lo que facilita la modularidad y legibilidad.
+      * ✅ .button, .title-section, .input-label
+      * ❌ .btn, .titleSection, .input_label
+   * **Uso de prefijos:** Prefija las clases con la funcionalidad o módulo donde se usan.
+      * ✅ .input-label, .input-container
+      * ❌ .label, .container
