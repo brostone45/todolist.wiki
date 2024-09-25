@@ -86,9 +86,9 @@ Este directorio contiene la lógica de negocio de la aplicación. Aquí se aloja
 
 Este es el punto de entrada principal de la aplicación, el archivo donde se inicializa todo el código del frontend. Aquí se inicializa el `router` para que se muestre el contenido requerido.
 
-## Buenas prácticas y convenciones
+# Buenas prácticas y convenciones
 
-### Naming
+## Naming
 1. **Nombres de Variables**
    * **Nombres descriptivos y específicos:** Las variables deben reflejar claramente su propósito o el tipo de datos que almacenan. Evita nombres genéricos como data, temp, info, etc.
       * ✅ `userFirstName`
