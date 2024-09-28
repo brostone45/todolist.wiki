@@ -1,1 +1,0 @@
-**In this section you will observe in a more concrete way the use, logic and design models that were used during the front-end development in a more explicit way.**
